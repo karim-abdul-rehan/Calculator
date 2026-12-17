@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#121214</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9EA7</color>
+    <color name="btn_number">#26262B</color>
+    <color name="btn_function">#3A3A42</color>
+    <color name="btn_operator">#FF9500</color>
+    <color name="btn_equals">#30A46C</color>
+</resources>
